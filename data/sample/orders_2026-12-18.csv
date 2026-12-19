@@ -1,0 +1,38 @@
+order_id,customer_id,order_date,city,product,quantity,unit_price,status,updated_at
+ORD-1101,CUST-042,2026-12-18,Bengaluru,keyboard,5,799.00,shipped,2026-12-18 14:52:00
+ORD-1102,CUST-047,2026-12-18,Hyderabad,backpack,3,299.00,placed,2026-12-18 12:56:00
+ORD-1103,CUST-029,2026-12-18,Chennai,desk lamp,5,1299.00,delivered,2026-12-18 14:21:00
+ORD-1104,CUST-002,2026-12-18,Bengaluru,backpack,2,799.00,placed,2026-12-18 13:51:00
+ORD-1105,CUST-017,2026-12-18,Bengaluru,backpack,5,499.00,delivered,2026-12-18 08:33:00
+ORD-1106,CUST-013,2026-12-18,Chennai,water bottle,4,799.00,delivered,2026-12-18 20:15:00
+ORD-1107,CUST-045,2026-12-18,Bengaluru,desk lamp,4,199.00,placed,2026-12-18 12:14:00
+ORD-1108,CUST-026,2026-12-18,Hyderabad,water bottle,3,1299.00,shipped,2026-12-18 15:35:00
+ORD-1109,CUST-034,2026-12-18,Bengaluru,desk lamp,5,499.00,shipped,2026-12-18 19:29:00
+ORD-1110,CUST-018,2026-12-18,Bengaluru,backpack,2,199.00,delivered,2026-12-18 11:20:00
+ORD-1111,CUST-008,2026-12-18,Hyderabad,keyboard,2,299.00,placed,2026-12-18 19:30:00
+ORD-1112,CUST-018,2026-12-18,Hyderabad,keyboard,5,1299.00,shipped,2026-12-18 09:53:00
+ORD-1113,CUST-013,2026-12-18,Bengaluru,water bottle,3,299.00,shipped,2026-12-18 08:45:00
+ORD-1114,CUST-035,2026-12-18,Chennai,backpack,1,199.00,delivered,2026-12-18 12:44:00
+ORD-1115,CUST-009,2026-12-18,Hyderabad,desk lamp,1,199.00,delivered,2026-12-18 12:30:00
+ORD-1116,CUST-031,2026-12-18,Bengaluru,backpack,2,199.00,shipped,2026-12-18 15:07:00
+ORD-1117,CUST-053,2026-12-18,Chennai,desk lamp,4,199.00,delivered,2026-12-18 18:43:00
+ORD-1118,CUST-004,2026-12-18,Chennai,water bottle,5,499.00,placed,2026-12-18 11:07:00
+ORD-1119,CUST-036,2026-12-18,Bengaluru,keyboard,5,1299.00,placed,2026-12-18 20:33:00
+ORD-1120,CUST-025,2026-12-18,Bengaluru,desk lamp,3,1299.00,shipped,2026-12-18 12:36:00
+ORD-1121,CUST-040,2026-12-18,Chennai,keyboard,1,299.00,delivered,2026-12-18 11:16:00
+ORD-1122,CUST-043,2026-12-18,Chennai,water bottle,2,299.00,delivered,2026-12-18 09:10:00
+ORD-1123,CUST-001,2026-12-18,Bengaluru,desk lamp,5,799.00,shipped,2026-12-18 08:14:00
+ORD-1124,CUST-019,2026-12-18,Hyderabad,backpack,4,199.00,delivered,2026-12-18 11:59:00
+ORD-1125,CUST-017,2026-12-18,Hyderabad,keyboard,2,799.00,placed,2026-12-18 16:14:00
+ORD-1011,CUST-014,2026-12-17,Hyderabad,backpack,1,1299.00,delivered,2026-12-18 09:00:00
+ORD-1012,CUST-047,2026-12-17,Chennai,water bottle,4,799.00,delivered,2026-12-18 09:00:00
+ORD-1013,CUST-036,2026-12-17,Chennai,backpack,1,299.00,delivered,2026-12-18 09:00:00
+ORD-1014,CUST-026,2026-12-17,Bengaluru,notebook,2,1299.00,delivered,2026-12-18 09:00:00
+ORD-1015,CUST-042,2026-12-17,Bengaluru,desk lamp,4,299.00,delivered,2026-12-18 09:00:00
+ORD-1016,CUST-048,2026-12-17,Hyderabad,keyboard,3,1299.00,delivered,2026-12-18 09:00:00
+ORD-1017,CUST-024,2026-12-17,Chennai,water bottle,5,799.00,delivered,2026-12-18 09:00:00
+ORD-1018,CUST-056,2026-12-17,Chennai,water bottle,2,799.00,delivered,2026-12-18 09:00:00
+ORD-1019,CUST-025,2026-12-17,Hyderabad,desk lamp,5,499.00,delivered,2026-12-18 09:00:00
+ORD-1020,CUST-047,2026-12-17,Chennai,keyboard,3,499.00,delivered,2026-12-18 09:00:00
+ORD-9005,,2026-12-18,Chennai,backpack,2,199.00,placed,2026-12-18 10:50:00
+ORD-9006,CUST-020,2026-12-18,Hyderabad,keyboard,two,799.00,placed,2026-12-18 15:44:00
