@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  lint-test-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Lint
+        run: ruff check src tests
+      - name: Tests
+        run: pytest -q
+      - name: Smoke - run the same daily file twice, second run must insert 0
+        run: |
+          python -m src.etl --input data/sample/orders_2026-12-17.csv --db /tmp/warehouse.duckdb
+          python -m src.etl --input data/sample/orders_2026-12-17.csv --db /tmp/warehouse.duckdb | tee /tmp/second-run.txt
+          grep -q "inserted=0 updated=0" /tmp/second-run.txt
+          grep -q "clean_orders_total=100" /tmp/second-run.txt
